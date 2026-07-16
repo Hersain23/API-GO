@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    ports:
+      - "9595:9595"
+    environment:
+      - PORT=9595
